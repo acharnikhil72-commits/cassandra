@@ -7,3 +7,4 @@ spring:
     local-datacenter: datacenter1
     keyspace-name: ticketing
     schema-action: create-if-not-exists
+#fhdjhf
